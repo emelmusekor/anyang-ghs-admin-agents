@@ -1,7 +1,6 @@
 name: Deploy static site to Pages
 on:
-  push:
-    branches: [main]
+  # 공개판은 저장소 Pages 설정(main 브랜치)이 올립니다. 이 작업은 손으로 돌릴 때만 씁니다.
   workflow_dispatch:
 permissions:
   contents: read
