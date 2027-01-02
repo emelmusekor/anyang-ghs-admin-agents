@@ -1,0 +1,6 @@
+AGENTS.md와 roles/coordinator.md를 읽어줘.
+지금까지 outputs/ 아래에 실제로 만들어진 파일만 목록으로 보여줘.
+업무별 원본 / 결과 / 검토자 기록 / 미해결 사항 / 사람 확인 항목을 대응해줘.
+다른 역할의 작업이 실제로 없으면 완료했다고 표시하지 마.
+outputs/TASK-FINAL/coordinator/index.md와 handoff.json으로 정리해.
+발송·초대·구매·공개·승인은 수행하지 마.

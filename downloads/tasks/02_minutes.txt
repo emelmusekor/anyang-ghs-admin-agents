@@ -1,0 +1,6 @@
+AGENTS.md와 roles/analyst.md를 읽어줘.
+source/meeting/M01.md를 읽고 결정 / 제안 / 보류를 구분해줘.
+할 일 / 담당자 / 기한 / 근거 L번호를 표로 작성해줘.
+명시되지 않은 담당자와 기한은 빈칸 또는 ‘미정’으로 남겨줘.
+outputs/TASK-MEETING/analyst/actions.md로 저장해.
+메일·일정 초대·구매를 실행하지 마.

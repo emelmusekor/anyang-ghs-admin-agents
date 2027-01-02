@@ -1,0 +1,7 @@
+AGENTS.md와 roles/analyst.md를 읽어줘.
+source/data/survey.csv의 점수는 1~5점만 유효하다.
+빈 점수와 범위 밖 점수를 각각 표시하고, 유효 응답 수·합계·평균·점수별 인원을 계산해줘.
+의견은 한 응답에 여러 주제가 있으면 복수 분류할 수 있다.
+주제별 응답 ID를 남기고, 주제 수와 응답자 수를 혼동하지 마.
+outputs/TASK-SURVEY/analyst/summary.md에 저장해.
+확인되지 않은 만족도 원인이나 개선 효과를 단정하지 마.

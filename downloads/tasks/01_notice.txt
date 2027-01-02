@@ -1,0 +1,6 @@
+AGENTS.md와 roles/analyst.md를 읽어줘.
+source/notices/01_notice.md부터 04_reminder.md까지 실제로 읽어줘.
+문서 ID / 발행일 / 항목 / 값 / 근거 위치 / 충돌 여부를 표로 정리해줘.
+신청마감의 충돌, ‘다음 주까지’의 불명확함, 없는 붙임과 제출 폴더 주소를 따로 적어줘.
+outputs/TASK-NOTICE/analyst/facts.csv와 issues.md로 저장해.
+안내문 작성·발송·원본 수정은 하지 마.

@@ -1,0 +1,7 @@
+AGENTS.md와 roles/analyst.md를 읽어줘.
+source/data/registration_rules.md를 먼저 읽고 registrations.csv를 처리해줘.
+원본 16행을 보존하고, 규칙에 따라 최신 기록·취소·보류·ID 누락·옛 기록을 나눠줘.
+같은 ID의 최신 시각이 같고 내용이 다르면 임의로 고르지 마.
+활성 신청, 취소, 보류, 오류, 미제출 목록과 집계 분모를 각각 보여줘.
+outputs/TASK-ROSTER/analyst/result.json에 저장해.
+계산 코드를 실행하려면 명령과 접근할 경로를 먼저 보여줘. 명단 외부 전송은 하지 마.

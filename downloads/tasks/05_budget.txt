@@ -1,0 +1,6 @@
+AGENTS.md와 roles/analyst.md를 읽어줘.
+source/data/budget_rules.md를 읽고 budget.csv를 검산해줘.
+수량×단가, 기재금액, 두 값의 차이를 행별로 비교해줘.
+재계산 합계와 예산 상한 초과액을 구분해줘.
+outputs/TASK-BUDGET/analyst/check.md로 저장해.
+예산 항목을 임의로 줄이거나 구매 승인·주문을 하지 마.

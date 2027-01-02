@@ -1,0 +1,6 @@
+AGENTS.md와 roles/analyst.md를 읽어줘.
+source/data/calendar_rules.md와 calendar.csv를 읽어줘.
+목표 행사와 같은 장소에서 시간이 겹치는 일정만 찾고, 경계 시각 처리 규칙도 설명해줘.
+시간대는 Asia/Seoul로 유지해.
+outputs/TASK-CALENDAR/analyst/conflicts.md로 저장해.
+캘린더 등록·초대·예약은 하지 마. 달력 파일이 필요하면 등록하지 않은 .ics 파일만 만들어줘.
